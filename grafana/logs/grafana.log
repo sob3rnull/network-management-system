@@ -2116,3 +2116,622 @@ logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=202
 logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:32:15.972674633Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
 logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:32:15.974704617Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
 logger=dashboard-service t=2026-03-08T13:32:15.985282513Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=settings t=2026-03-08T13:34:30.20536074Z level=info msg="Starting Grafana" version=12.4.0 commit=d1729c53a7f44e2e58947eb44eb896c2fb1c30b3 branch=release-12.4.0 compiled=2026-03-08T13:34:30Z
+logger=settings t=2026-03-08T13:34:30.208397483Z level=info msg="Unified migration configs enforced"
+logger=settings t=2026-03-08T13:34:30.208859648Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=playlists.playlist.grafana.app
+logger=settings t=2026-03-08T13:34:30.209388932Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+logger=settings t=2026-03-08T13:34:30.209685142Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+logger=settings t=2026-03-08T13:34:30.209961718Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+logger=settings t=2026-03-08T13:34:30.21019968Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+logger=settings t=2026-03-08T13:34:30.210479309Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:34:30.210762246Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:34:30.21315066Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+logger=settings t=2026-03-08T13:34:30.214030337Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+logger=settings t=2026-03-08T13:34:30.214679772Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+logger=settings t=2026-03-08T13:34:30.215276868Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:34:30.215626775Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:34:30.215991206Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_REPORTING_ENABLED=false"
+logger=settings t=2026-03-08T13:34:30.21629475Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_UPDATES=true"
+logger=settings t=2026-03-08T13:34:30.216527326Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=true"
+logger=settings t=2026-03-08T13:34:30.216801966Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_USER=admin"
+logger=settings t=2026-03-08T13:34:30.217078456Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+logger=settings t=2026-03-08T13:34:30.21729001Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_ENABLED=false"
+logger=settings t=2026-03-08T13:34:30.217511258Z level=info msg="Config overridden from Environment variable" var="GF_LOG_MODE=console file"
+logger=settings t=2026-03-08T13:34:30.217771015Z level=info msg=Target target=[all]
+logger=settings t=2026-03-08T13:34:30.218177045Z level=info msg="Path Home" path=/usr/share/grafana
+logger=settings t=2026-03-08T13:34:30.218419563Z level=info msg="Path Data" path=/var/lib/grafana
+logger=settings t=2026-03-08T13:34:30.219057053Z level=info msg="Path Logs" path=/var/log/grafana
+logger=settings t=2026-03-08T13:34:30.219784632Z level=info msg="Path Plugins" path=/var/lib/grafana/plugins
+logger=settings t=2026-03-08T13:34:30.220177544Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+logger=settings t=2026-03-08T13:34:30.220709547Z level=info msg="App mode production"
+logger=featuremgmt t=2026-03-08T13:34:30.22276896Z level=info msg=FeatureToggles alertingImportYAMLUI=true alertingNotificationsStepMode=true cloudWatchRoundUpEndTime=true alertingSaveStateCompressed=true prometheusAzureOverrideAudience=true preventPanelChromeOverflow=true logsExploreTableVisualisation=true awsDatasourcesTempCredentials=true grafanaAssistantInProfilesDrilldown=true lokiQuerySplitting=true kubernetesDashboards=true awsAsyncQueryCaching=true cloudWatchCrossAccountQuerying=true alertingUIOptimizeReducer=true cloudWatchNewLabelParsing=true lokiLabelNamesQueryApi=true alertingRuleVersionHistoryRestore=true improvedExternalSessionHandlingSAML=true alertingRulePermanentlyDelete=true sharingDashboardImage=true onlyStoreActionSets=true newLogsPanel=true alertingUseNewSimplifiedRoutingHashAlgorithm=true publicDashboardsScene=true alertingRuleRecoverDeleted=true azureResourcePickerUpdates=true newTimeRangeZoomShortcuts=true alertingQueryAndExpressionsStepMode=true dashgpt=true azureMonitorEnableUserAuth=true logsContextDatasourceUi=true azureMonitorPrometheusExemplars=true newPanelPadding=true dashboardScene=true improvedExternalSessionHandling=true logsPanelControls=true timeRangePan=true alertingMigrationUI=true annotationPermissionUpdate=true alertingBulkActionsInUI=true grafanaconThemes=true useSessionStorageForRedirection=true newFiltersUI=true alertRuleRestore=true enableSCIM=true influxdbBackendMigration=true
+logger=sqlstore t=2026-03-08T13:34:30.224220303Z level=info msg="Connecting to DB" dbtype=sqlite3
+logger=sqlstore t=2026-03-08T13:34:30.224487589Z level=info msg="Using SQLite driver" driver="mattn/go-sqlite3 (CGO enabled)"
+logger=migrator t=2026-03-08T13:34:30.28803618Z level=info msg="Locking database"
+logger=migrator t=2026-03-08T13:34:30.288366467Z level=info msg="Starting DB migrations"
+logger=migrator t=2026-03-08T13:34:30.365398431Z level=info msg="migrations completed" performed=0 skipped=710 duration=2.661922ms
+logger=migrator t=2026-03-08T13:34:30.37141241Z level=info msg="Unlocking database"
+logger=secrets t=2026-03-08T13:34:30.377707925Z level=info msg="Envelope encryption state" currentprovider=secretKey.v1
+logger=plugin.angulardetectorsprovider.dynamic t=2026-03-08T13:34:41.63934965Z level=info msg="Restored cache from database" duration=12.087252ms
+logger=accesscontrol.service t=2026-03-08T13:34:41.661102823Z level=info msg="Starting migration to remove deprecated permissions" migration=removeDeprecatedPermissions
+logger=accesscontrol.service t=2026-03-08T13:34:41.682664434Z level=info msg="Completed migration to remove deprecated permissions" migration=removeDeprecatedPermissions totalRemoved=0 duration=21.562201ms
+logger=plugin.store t=2026-03-08T13:34:41.684772059Z level=info msg="Loading plugins..."
+logger=plugins.registration t=2026-03-08T13:34:48.612762861Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
+logger=plugins.registration t=2026-03-08T13:34:55.839353796Z level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app
+logger=plugins.registration t=2026-03-08T13:35:02.078785305Z level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app
+logger=plugins.registration t=2026-03-08T13:35:13.411112353Z level=info msg="Plugin registered" pluginId=grafana-pyroscope-app
+logger=plugin.store t=2026-03-08T13:35:13.412004619Z level=info msg="Plugins loaded" count=57 duration=31.595361668s
+logger=secret-migrator t=2026-03-08T13:35:13.425949445Z level=info msg="Locking database"
+logger=secret-migrator t=2026-03-08T13:35:13.426839194Z level=info msg="Starting DB migrations"
+logger=secret-migrator t=2026-03-08T13:35:13.443826193Z level=info msg="migrations completed" performed=0 skipped=33 duration=146.478µs
+logger=secret-migrator t=2026-03-08T13:35:13.450863199Z level=info msg="Unlocking database"
+logger=resource-db t=2026-03-08T13:35:13.472454548Z level=info msg="Using database section" db_type=sqlite3
+logger=resource-db t=2026-03-08T13:35:13.475518444Z level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+logger=resource-migrator t=2026-03-08T13:35:13.525472522Z level=info msg="Locking database"
+logger=resource-migrator t=2026-03-08T13:35:13.526142986Z level=info msg="Starting DB migrations"
+logger=resource-migrator t=2026-03-08T13:35:13.584659543Z level=info msg="migrations completed" performed=0 skipped=41 duration=137.833µs
+logger=resource-migrator t=2026-03-08T13:35:13.593774142Z level=info msg="Unlocking database"
+t=2026-03-08T13:35:13.597194826Z level=info caller=logger.go:214 time=2026-03-08T13:35:13.596552843Z msg="Using channel notifier" logger=sql-resource-server
+logger=resource-search t=2026-03-08T13:35:13.609903514Z level=info msg="search index initialized" duration_secs=0 total_docs=0
+logger=storage.unified.migrations t=2026-03-08T13:35:13.705229798Z level=info msg="Running migrations for unified storage"
+logger=storage.unified.migrations t=2026-03-08T13:35:13.712887566Z level=info msg="Auto-migration already completed, enabling mode 5 for resources" migration=folders-dashboards
+logger=storage.unified.migrations t=2026-03-08T13:35:13.713640195Z level=info msg="Migration is disabled in config, skipping" migration=shorturls
+logger=unifiedstorage-migrator t=2026-03-08T13:35:13.714546468Z level=info msg="Locking database"
+logger=unifiedstorage-migrator t=2026-03-08T13:35:13.71516417Z level=info msg="Starting DB migrations"
+logger=unifiedstorage-migrator t=2026-03-08T13:35:13.729241365Z level=info msg="migrations completed" performed=0 skipped=3 duration=50.434µs
+logger=unifiedstorage-migrator t=2026-03-08T13:35:13.735864651Z level=info msg="Unlocking database"
+logger=storage.unified.migrations t=2026-03-08T13:35:13.736742531Z level=info msg="Unified storage migrations completed successfully"
+logger=annotations t=2026-03-08T13:35:13.782396121Z level=info msg="Starting annotation dashboard_uid migration in background"
+logger=annotations t=2026-03-08T13:35:13.783407108Z level=info msg="Starting batched dashboard_uid migration for annotations (newest first)" batchSize=5000
+logger=annotations t=2026-03-08T13:35:13.797038761Z level=info msg="Completed dashboard_uid migration for annotations" totalUpdated=0
+logger=annotations t=2026-03-08T13:35:13.798716011Z level=info msg="Annotation dashboard_uid migration completed successfully"
+logger=live.push_http t=2026-03-08T13:35:13.883563473Z level=info msg="Live Push Gateway initialization"
+logger=ngalert.notifier t=2026-03-08T13:35:13.919283223Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.notifier component=alertmanager orgID=1 t=2026-03-08T13:35:13.930779304Z level=info msg="Applying new configuration to Alertmanager" configHash=166dbc8552660bc83256def4ec6c992d
+logger=ngalert.notifier t=2026-03-08T13:35:13.931635759Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.writer t=2026-03-08T13:35:14.027775349Z level=info msg="Setting up remote write using data sources" timeout=30s default_datasource_uid=
+logger=ngalert t=2026-03-08T13:35:14.029924685Z level=info msg="Using protobuf-based alert instance store"
+logger=ngalert.state.manager.persist t=2026-03-08T13:35:14.030720047Z level=info msg="Using sync rule state persister (compressed)"
+logger=query_data t=2026-03-08T13:35:14.035304527Z level=info msg="Query Service initialization"
+logger=infra.usagestats.collector t=2026-03-08T13:35:14.063494231Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:14.29239105Z level=info msg=starting module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:14.293301747Z level=info msg=starting module=grafana-apiserver
+logger=grafana-apiserver t=2026-03-08T13:35:15.028302042Z level=info msg="Adding GroupVersion preferences.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.0319393Z level=info msg="Adding GroupVersion collections.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.033260943Z level=info msg="Adding GroupVersion features.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.044300177Z level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.046333383Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.047763883Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.049118841Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.050226062Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.050208936Z msg="Zanzana is not enabled; skipping folder propagation hooks"
+logger=grafana-apiserver t=2026-03-08T13:35:15.052652834Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.058719304Z level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.06084524Z level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.062163885Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.062142497Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+t=2026-03-08T13:35:15.062893742Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.062867535Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+logger=grafana-apiserver t=2026-03-08T13:35:15.065229597Z level=info msg="Adding GroupVersion playlist.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.067216605Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.068090385Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.068065063Z msg="Installed APIs for app" app=playlist
+t=2026-03-08T13:35:15.06907036Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.069048236Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=plugins.plugins.grafana.app app=plugins
+t=2026-03-08T13:35:15.069779045Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.069748746Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=metas.plugins.grafana.app app=plugins
+logger=grafana-apiserver t=2026-03-08T13:35:15.074778828Z level=info msg="Adding GroupVersion plugins.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.075778502Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.075756954Z msg="Installed APIs for app" app=plugins
+t=2026-03-08T13:35:15.076704638Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.076684543Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:35:15.077363147Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.077344808Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:35:15.077962438Z level=warn caller=logger.go:224 time=2026-03-08T13:35:15.077952361Z msg="Cluster-scoped subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+logger=grafana-apiserver t=2026-03-08T13:35:15.080436679Z level=info msg="Adding GroupVersion example.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:35:15.082848786Z level=info msg="Adding GroupVersion example.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.084157344Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.084134787Z msg="Installed APIs for app" app=example
+logger=grafana-apiserver t=2026-03-08T13:35:15.088423833Z level=info msg="Adding GroupVersion notifications.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:35:15.089504525Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.089482863Z msg="Installed APIs for app" app=alerting-notifications
+t=2026-03-08T13:35:15.787190579Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.787156269Z msg="App initialized" app=playlist
+t=2026-03-08T13:35:15.78797192Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.787949052Z msg="App initialized" app=plugins
+t=2026-03-08T13:35:15.788017244Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.787994196Z msg="App initialized" app=alerting-notifications
+t=2026-03-08T13:35:15.787485051Z level=info caller=logger.go:214 time=2026-03-08T13:35:15.787459772Z msg="App initialized" app=example
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:15.78818576Z level=info msg=starting module=plugins.store
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:15.791066731Z level=info msg=starting module=plugin.backgroundinstaller
+logger=plugin.backgroundinstaller t=2026-03-08T13:35:15.791778086Z level=info msg="Plugins installed" plugins=[]
+logger=plugin.backgroundinstaller t=2026-03-08T13:35:15.792472962Z level=info msg="Installing plugins" plugins="[{ID:grafana-lokiexplore-app Version: URL:} {ID:grafana-pyroscope-app Version: URL:} {ID:grafana-exploretraces-app Version: URL:} {ID:grafana-metricsdrilldown-app Version: URL:}]"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:15.792648251Z level=info msg=starting module=provisioning
+logger=provisioning.plugins t=2026-03-08T13:35:16.132363544Z level=error msg="Failed to read plugin provisioning files from directory" path=/etc/grafana/provisioning/plugins error="open /etc/grafana/provisioning/plugins: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:35:16.133685134Z level=error msg="can't read alerting provisioning files from directory" path=/etc/grafana/provisioning/alerting error="open /etc/grafana/provisioning/alerting: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:35:16.13446601Z level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2026-03-08T13:35:16.135100358Z level=info msg="finished to provision alerting"
+logger=dashboard-service t=2026-03-08T13:35:16.172129819Z level=info msg="not eligible for automated cleanup" reason="contains dashboards with allowUiUpdates"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:35:16.201517344Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:35:16.233211613Z level=info msg="Finished building index" elapsed=30.926922ms listRV=1772975625987983
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:35:16.233959575Z level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-03-08T13:45:16.233945662Z
+logger=provisioning.dashboard t=2026-03-08T13:35:16.292837429Z level=info msg="starting to provision dashboards"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:35:16.384337721Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:35:16.396258826Z level=info msg="Finished building index" elapsed=11.118897ms listRV=1772975625820010
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:35:16.397230267Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-03-08T13:45:16.397222503Z
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.497385568Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.499718542Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.50040014Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard t=2026-03-08T13:35:16.501478041Z level=warn msg="Failed to provision config" name=PerformanceOverviewDashboards error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.533947304Z level=info msg=starting module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534012011Z level=info msg=starting module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534072081Z level=info msg=starting module=*service.UsageStats
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534093535Z level=info msg=starting module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.5341151Z level=info msg=starting module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534131318Z level=info msg=starting module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534152112Z level=info msg=starting module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534189135Z level=info msg=starting module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534206739Z level=info msg=starting module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534218887Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534238289Z level=info msg=starting module=*store.standardStorageService
+logger=grafanaStorageLogger t=2026-03-08T13:35:16.544250376Z level=info msg="Storage starting"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534254265Z level=info msg=starting module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534287581Z level=info msg=starting module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534300084Z level=info msg=starting module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534311362Z level=info msg=starting module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534323502Z level=info msg=starting module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534339404Z level=info msg=starting module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534378418Z level=info msg=starting module=*service.DashboardUpdater
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534395305Z level=info msg=starting module=*store.dummyEntityEventsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534375081Z level=info msg=starting module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534394128Z level=info msg=starting module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534411908Z level=info msg=starting module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.53441566Z level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534401323Z level=info msg=starting module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534440532Z level=info msg=starting module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534424805Z level=info msg=starting module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534472985Z level=info msg=starting module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.53444699Z level=info msg=starting module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534443624Z level=info msg=starting module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534432367Z level=info msg=starting module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534466139Z level=info msg=starting module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534499037Z level=info msg=starting module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.534460064Z level=info msg=starting module=*ssosettingsimpl.Service
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.534921023Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=ngalert.multiorg.alertmanager t=2026-03-08T13:35:16.540660571Z level=info msg="Starting MultiOrg Alertmanager"
+logger=ngalert t=2026-03-08T13:35:16.542348257Z level=info msg="Primary node, alert rule evaluation enabled"
+logger=app-registry t=2026-03-08T13:35:16.570080614Z level=info msg="app registry initialized"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:35:16.597184492Z level=info msg="All modules healthy"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.606275506Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=ngalert.state.manager t=2026-03-08T13:35:16.609422354Z level=info msg="Warming state cache for startup"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.615724404Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:16.622609619Z level=warn msg="error watching folder: %w"
+logger=http.server t=2026-03-08T13:35:16.632562674Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=ngalert.state.manager t=2026-03-08T13:35:16.733709288Z level=info msg="State cache has been initialized" states=0 duration=124.286737ms
+logger=ngalert.scheduler t=2026-03-08T13:35:16.734732015Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2026-03-08T13:35:16.736830104Z level=info msg=starting component=ticker first_tick=2026-03-08T13:35:20Z
+logger=plugins.update.checker t=2026-03-08T13:35:17.004726016Z level=info msg="Update check succeeded" duration=464.951467ms
+logger=plugins.update.checker t=2026-03-08T13:35:17.005525088Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=grafana.update.checker t=2026-03-08T13:35:17.137334689Z level=info msg="Update check succeeded" duration=571.927189ms
+logger=context userId=0 orgId=0 uname= t=2026-03-08T13:35:17.776527658Z level=info msg="Request Completed" method=GET path=/ status=302 remote_addr=172.18.0.1 time_ms=13 duration=13.035895ms size=47 referer= handler=/ status_source=server
+logger=context userId=0 orgId=0 uname= t=2026-03-08T13:35:17.8689845Z level=info msg="Request Completed" method=GET path=/user/auth-tokens/rotate status=302 remote_addr=172.18.0.1 time_ms=65 duration=65.458965ms size=24 referer= handler=/user/auth-tokens/rotate status_source=server
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:35:42.382680766Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=172.18.0.1 time_ms=51 duration=51.646304ms size=0 referer= handler=/api/live/ws status_source=server
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:46.523399534Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:46.537381866Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:46.547750044Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:35:46.559391509Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:35:46.629500538Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=live t=2026-03-08T13:35:52.443817014Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/network-mgmt-dashboard address=grafana/dashboard/uid/network-mgmt-dashboard
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:01.183818985Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8028 duration=8.028279377s size=372 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:01.18393981Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8031 duration=8.031487419s size=372 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:01.184092951Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8013 duration=8.013397963s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:01.184099637Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8008 duration=8.008469893s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:01.183856112Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8017 duration=8.017357621s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=dashboard-service t=2026-03-08T13:36:16.50010549Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:16.509874947Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:16.512308891Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:16.512955248Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:16.51467757Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:36:20.510175478Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:36:20.517934954Z level=info msg="Finished building index" elapsed=6.992654ms listRV=1
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:36:20.518909609Z level=info msg="Storing index in cache" key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" expiration=2026-03-08T13:46:20.518900918Z
+logger=infra.usagestats t=2026-03-08T13:36:20.532362392Z level=info msg="Usage stats are ready to report"
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:30.677604276Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8135 duration=8.135405093s size=569 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:30.677965679Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8128 duration=8.128349028s size=569 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:30.677730008Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8130 duration=8.130866662s size=569 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:30.67752861Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8135 duration=8.135863499s size=384 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:36:30.678417417Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8138 duration=8.138980159s size=384 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=dashboard-service t=2026-03-08T13:36:46.487804054Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:46.500852698Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:46.503246111Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:46.504121734Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:36:46.505984383Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:16.518612837Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:16.522550604Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:16.523536015Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:16.526091722Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:37:16.543964629Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:37:46.474432667Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:46.486982104Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:46.489437046Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:46.490550409Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:37:46.492082581Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:38:16.444859759Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:16.480891979Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:16.482089313Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:16.482552402Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:16.483124974Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:38:46.463668639Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:46.476761442Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:46.479564718Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:46.480171823Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:38:46.481478103Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:39:16.443828047Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:16.471464788Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:16.473184773Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:16.473906469Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:16.474789965Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:39:46.447235395Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:46.468897971Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:46.471108317Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:46.47170248Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:39:46.472876473Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:16.465551172Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:40:16.465680705Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:16.469247225Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:16.470264461Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:16.471902339Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:40:39.163144777Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8083 duration=8.083616403s size=372 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:40:39.16318677Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8080 duration=8.080260655s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:40:39.163217172Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8081 duration=8.081530668s size=372 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:40:39.163529661Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8064 duration=8.064964655s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:40:39.16353055Z level=info msg="Request Completed" method=POST path=/api/ds/query status=400 remote_addr=172.18.0.1 time_ms=8070 duration=8.070143428s size=551 referer="http://localhost:3000/d/network-mgmt-dashboard/636065f?from=now-1h&orgId=1&refresh=30s&timezone=browser&to=now" handler=/api/ds/query status_source=downstream
+logger=dashboard-service t=2026-03-08T13:40:46.453899773Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:46.461503546Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:46.463337223Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:46.464115882Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:40:46.465244578Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:41:16.42307176Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:16.457952723Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:16.459642556Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:16.460042074Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:16.460924398Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:46.454774992Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:46.457092896Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:46.457845553Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:41:46.459402923Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:41:46.459592459Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:42:16.445341854Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:16.45239763Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:16.454941646Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:16.456182869Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:16.457946254Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:42:46.449109102Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:46.449826165Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:46.451520792Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:46.451927371Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:42:46.453122492Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:43:16.416382453Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:16.445742243Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:16.446794053Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:16.447139235Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:16.447747328Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:46.443058541Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:46.446545263Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:46.447619419Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:43:46.450405593Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:43:46.474250265Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=server t=2026-03-08T13:43:56.915136264Z level=info msg="Shutdown started" reason="System signal: terminated"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916543487Z level=info msg="module stopped" module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916628943Z level=info msg="module stopped" module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916654701Z level=info msg="module stopped" module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916804908Z level=info msg="module stopped" module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916848249Z level=info msg="module stopped" module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916838682Z level=info msg="module stopped" module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916949854Z level=info msg="module stopped" module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916997774Z level=info msg="module stopped" module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.916542974Z level=info msg="module stopped" module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917239995Z level=info msg="module stopped" module=*service.DashboardUpdater
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917376356Z level=info msg="module stopped" module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917280655Z level=info msg="module stopped" module=*store.standardStorageService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917436577Z level=info msg="module stopped" module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917442647Z level=info msg="module stopped" module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917509671Z level=info msg="module stopped" module=*store.dummyEntityEventsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917567439Z level=info msg="module stopped" module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917541759Z level=info msg="module stopped" module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.91763275Z level=info msg="module stopped" module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917713117Z level=info msg="module stopped" module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917638049Z level=info msg="module stopped" module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.91779121Z level=info msg="module stopped" module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917917473Z level=info msg="module stopped" module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917914555Z level=info msg="module stopped" module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.917987839Z level=info msg="module stopped" module=*service.UsageStats
+logger=ngalert.scheduler t=2026-03-08T13:43:56.918099344Z level=info msg=stopped component=ticker last_tick=2026-03-08T13:43:50Z
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918249942Z level=info msg="module stopped" module=*ssosettingsimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.91832607Z level=info msg="module stopped" module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918377215Z level=info msg="module stopped" module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918421704Z level=info msg="module stopped" module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918476908Z level=info msg="module stopped" module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918836088Z level=info msg="module stopped" module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.919109645Z level=info msg="module stopped" module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.918025305Z level=info msg="module stopped" module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.934443057Z level=info msg="module stopped" module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.953148463Z level=info msg="module stopped" module=provisioning
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.954173417Z level=info msg="module stopped" module=plugin.backgroundinstaller
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.955886261Z level=info msg="module stopped" module=plugins.store
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.956991173Z level=info msg="module stopped" module=grafana-apiserver
+logger=grafana-apiserver t=2026-03-08T13:43:56.957237538Z level=info msg="StorageObjectCountTracker pruner is exiting"
+t=2026-03-08T13:43:56.957433719Z level=info caller=logger.go:214 time=2026-03-08T13:43:56.95737801Z msg="App runner exited without error" app=alerting-notifications
+t=2026-03-08T13:43:56.957552375Z level=info caller=logger.go:214 time=2026-03-08T13:43:56.957525149Z msg="App runner exited without error" app=example
+t=2026-03-08T13:43:56.957555524Z level=info caller=logger.go:214 time=2026-03-08T13:43:56.957481247Z msg="App runner exited without error" app=playlist
+t=2026-03-08T13:43:56.957628343Z level=info caller=logger.go:214 time=2026-03-08T13:43:56.957430275Z msg="App runner exited without error" app=plugins
+logger=tracing t=2026-03-08T13:43:56.95842542Z level=info msg="Closing tracing"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.962090071Z level=info msg="module stopped" module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:43:56.962903427Z level=info msg="All modules stopped"
+logger=settings t=2026-03-08T13:44:06.158907115Z level=info msg="Starting Grafana" version=12.4.0 commit=d1729c53a7f44e2e58947eb44eb896c2fb1c30b3 branch=release-12.4.0 compiled=2026-03-08T13:44:06Z
+logger=settings t=2026-03-08T13:44:06.160623212Z level=info msg="Unified migration configs enforced"
+logger=settings t=2026-03-08T13:44:06.161205132Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=playlists.playlist.grafana.app
+logger=settings t=2026-03-08T13:44:06.162034407Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+logger=settings t=2026-03-08T13:44:06.162802941Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+logger=settings t=2026-03-08T13:44:06.163526237Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+logger=settings t=2026-03-08T13:44:06.164390059Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+logger=settings t=2026-03-08T13:44:06.165059221Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:44:06.165754196Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:44:06.166487772Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+logger=settings t=2026-03-08T13:44:06.167244569Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+logger=settings t=2026-03-08T13:44:06.168009155Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+logger=settings t=2026-03-08T13:44:06.168638662Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:44:06.169347532Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:44:06.170086863Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_REPORTING_ENABLED=false"
+logger=settings t=2026-03-08T13:44:06.170695845Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_UPDATES=true"
+logger=settings t=2026-03-08T13:44:06.171242689Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=true"
+logger=settings t=2026-03-08T13:44:06.171951999Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_USER=admin"
+logger=settings t=2026-03-08T13:44:06.172553766Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+logger=settings t=2026-03-08T13:44:06.173204225Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_ENABLED=false"
+logger=settings t=2026-03-08T13:44:06.173920793Z level=info msg="Config overridden from Environment variable" var="GF_LOG_MODE=console file"
+logger=settings t=2026-03-08T13:44:06.174701612Z level=info msg=Target target=[all]
+logger=settings t=2026-03-08T13:44:06.17538312Z level=info msg="Path Home" path=/usr/share/grafana
+logger=settings t=2026-03-08T13:44:06.176205841Z level=info msg="Path Data" path=/var/lib/grafana
+logger=settings t=2026-03-08T13:44:06.176872121Z level=info msg="Path Logs" path=/var/log/grafana
+logger=settings t=2026-03-08T13:44:06.177481248Z level=info msg="Path Plugins" path=/var/lib/grafana/plugins
+logger=settings t=2026-03-08T13:44:06.178156167Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+logger=settings t=2026-03-08T13:44:06.178713921Z level=info msg="App mode production"
+logger=featuremgmt t=2026-03-08T13:44:06.181210283Z level=info msg=FeatureToggles azureMonitorEnableUserAuth=true annotationPermissionUpdate=true dashboardScene=true alertingQueryAndExpressionsStepMode=true dashgpt=true influxdbBackendMigration=true useSessionStorageForRedirection=true lokiLabelNamesQueryApi=true azureMonitorPrometheusExemplars=true alertingSaveStateCompressed=true newLogsPanel=true alertingNotificationsStepMode=true logsPanelControls=true publicDashboardsScene=true alertingUIOptimizeReducer=true alertingUseNewSimplifiedRoutingHashAlgorithm=true enableSCIM=true cloudWatchNewLabelParsing=true awsAsyncQueryCaching=true azureResourcePickerUpdates=true kubernetesDashboards=true newFiltersUI=true newTimeRangeZoomShortcuts=true onlyStoreActionSets=true alertingRuleVersionHistoryRestore=true lokiQuerySplitting=true alertRuleRestore=true improvedExternalSessionHandlingSAML=true alertingRuleRecoverDeleted=true improvedExternalSessionHandling=true alertingMigrationUI=true grafanaconThemes=true logsContextDatasourceUi=true cloudWatchRoundUpEndTime=true timeRangePan=true alertingBulkActionsInUI=true newPanelPadding=true prometheusAzureOverrideAudience=true sharingDashboardImage=true cloudWatchCrossAccountQuerying=true preventPanelChromeOverflow=true awsDatasourcesTempCredentials=true grafanaAssistantInProfilesDrilldown=true logsExploreTableVisualisation=true alertingImportYAMLUI=true alertingRulePermanentlyDelete=true
+logger=sqlstore t=2026-03-08T13:44:06.183128704Z level=info msg="Connecting to DB" dbtype=sqlite3
+logger=sqlstore t=2026-03-08T13:44:06.184009368Z level=info msg="Using SQLite driver" driver="mattn/go-sqlite3 (CGO enabled)"
+logger=migrator t=2026-03-08T13:44:06.252402637Z level=info msg="Locking database"
+logger=migrator t=2026-03-08T13:44:06.253263121Z level=info msg="Starting DB migrations"
+logger=migrator t=2026-03-08T13:44:06.3725688Z level=info msg="migrations completed" performed=0 skipped=710 duration=1.130968ms
+logger=migrator t=2026-03-08T13:44:06.378841963Z level=info msg="Unlocking database"
+logger=secrets t=2026-03-08T13:44:06.385282429Z level=info msg="Envelope encryption state" currentprovider=secretKey.v1
+logger=plugin.angulardetectorsprovider.dynamic t=2026-03-08T13:44:11.577121073Z level=info msg="Restored cache from database" duration=6.534297ms
+logger=accesscontrol.service t=2026-03-08T13:44:11.588151032Z level=info msg="Starting migration to remove deprecated permissions" migration=removeDeprecatedPermissions
+logger=accesscontrol.service t=2026-03-08T13:44:11.598008247Z level=info msg="Completed migration to remove deprecated permissions" migration=removeDeprecatedPermissions totalRemoved=0 duration=9.859755ms
+logger=plugin.store t=2026-03-08T13:44:11.599129553Z level=info msg="Loading plugins..."
+logger=plugins.registration t=2026-03-08T13:44:13.260301611Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
+logger=plugins.registration t=2026-03-08T13:44:22.617253611Z level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app
+logger=plugins.registration t=2026-03-08T13:44:31.105376468Z level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app
+logger=plugins.registration t=2026-03-08T13:44:41.24201527Z level=info msg="Plugin registered" pluginId=grafana-pyroscope-app
+logger=plugin.store t=2026-03-08T13:44:41.242906654Z level=info msg="Plugins loaded" count=57 duration=29.646909668s
+logger=secret-migrator t=2026-03-08T13:44:41.25390294Z level=info msg="Locking database"
+logger=secret-migrator t=2026-03-08T13:44:41.254656435Z level=info msg="Starting DB migrations"
+logger=secret-migrator t=2026-03-08T13:44:41.268360869Z level=info msg="migrations completed" performed=0 skipped=33 duration=117.155µs
+logger=secret-migrator t=2026-03-08T13:44:41.274680924Z level=info msg="Unlocking database"
+logger=resource-db t=2026-03-08T13:44:41.290145358Z level=info msg="Using database section" db_type=sqlite3
+logger=resource-db t=2026-03-08T13:44:41.292188986Z level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+logger=resource-migrator t=2026-03-08T13:44:41.335687326Z level=info msg="Locking database"
+logger=resource-migrator t=2026-03-08T13:44:41.336364553Z level=info msg="Starting DB migrations"
+logger=resource-migrator t=2026-03-08T13:44:41.40230348Z level=info msg="migrations completed" performed=0 skipped=41 duration=153.978µs
+logger=resource-migrator t=2026-03-08T13:44:41.411147196Z level=info msg="Unlocking database"
+t=2026-03-08T13:44:41.412360076Z level=info caller=logger.go:214 time=2026-03-08T13:44:41.412321325Z msg="Using channel notifier" logger=sql-resource-server
+logger=resource-search t=2026-03-08T13:44:41.42179213Z level=info msg="search index initialized" duration_secs=0 total_docs=0
+logger=storage.unified.migrations t=2026-03-08T13:44:41.493156381Z level=info msg="Running migrations for unified storage"
+logger=storage.unified.migrations t=2026-03-08T13:44:41.498823615Z level=info msg="Auto-migration already completed, enabling mode 5 for resources" migration=folders-dashboards
+logger=storage.unified.migrations t=2026-03-08T13:44:41.499579173Z level=info msg="Migration is disabled in config, skipping" migration=shorturls
+logger=unifiedstorage-migrator t=2026-03-08T13:44:41.50038479Z level=info msg="Locking database"
+logger=unifiedstorage-migrator t=2026-03-08T13:44:41.500937817Z level=info msg="Starting DB migrations"
+logger=unifiedstorage-migrator t=2026-03-08T13:44:41.511797081Z level=info msg="migrations completed" performed=0 skipped=3 duration=51.614µs
+logger=unifiedstorage-migrator t=2026-03-08T13:44:41.518161709Z level=info msg="Unlocking database"
+logger=storage.unified.migrations t=2026-03-08T13:44:41.51902573Z level=info msg="Unified storage migrations completed successfully"
+logger=annotations t=2026-03-08T13:44:41.553000688Z level=info msg="Starting annotation dashboard_uid migration in background"
+logger=annotations t=2026-03-08T13:44:41.553854944Z level=info msg="Starting batched dashboard_uid migration for annotations (newest first)" batchSize=5000
+logger=annotations t=2026-03-08T13:44:41.563429725Z level=info msg="Completed dashboard_uid migration for annotations" totalUpdated=0
+logger=annotations t=2026-03-08T13:44:41.564327283Z level=info msg="Annotation dashboard_uid migration completed successfully"
+logger=live.push_http t=2026-03-08T13:44:41.608425028Z level=info msg="Live Push Gateway initialization"
+logger=ngalert.notifier t=2026-03-08T13:44:41.632477514Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.notifier component=alertmanager orgID=1 t=2026-03-08T13:44:41.639351106Z level=info msg="Applying new configuration to Alertmanager" configHash=166dbc8552660bc83256def4ec6c992d
+logger=ngalert.notifier t=2026-03-08T13:44:41.639896911Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.writer t=2026-03-08T13:44:41.693783693Z level=info msg="Setting up remote write using data sources" timeout=30s default_datasource_uid=
+logger=ngalert t=2026-03-08T13:44:41.695013988Z level=info msg="Using protobuf-based alert instance store"
+logger=ngalert.state.manager.persist t=2026-03-08T13:44:41.695647252Z level=info msg="Using sync rule state persister (compressed)"
+logger=query_data t=2026-03-08T13:44:41.698616162Z level=info msg="Query Service initialization"
+logger=infra.usagestats.collector t=2026-03-08T13:44:41.71011728Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:41.954445058Z level=info msg=starting module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:41.955491339Z level=info msg=starting module=grafana-apiserver
+t=2026-03-08T13:44:42.39671583Z level=info caller=logger.go:214 time=2026-03-08T13:44:42.396698947Z msg="Zanzana is not enabled; skipping folder propagation hooks"
+logger=grafana-apiserver t=2026-03-08T13:44:42.39921614Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.404832252Z level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.406863362Z level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.408329487Z level=info msg="Adding GroupVersion preferences.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.410170546Z level=info msg="Adding GroupVersion collections.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.411296323Z level=info msg="Adding GroupVersion features.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.438989674Z level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.441024582Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.442414174Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.44408507Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+t=2026-03-08T13:44:42.445251893Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.445232225Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+t=2026-03-08T13:44:42.445892513Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.445873469Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+logger=grafana-apiserver t=2026-03-08T13:44:42.448597333Z level=info msg="Adding GroupVersion playlist.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.450312451Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:44:42.451394183Z level=info caller=logger.go:214 time=2026-03-08T13:44:42.451375023Z msg="Installed APIs for app" app=playlist
+t=2026-03-08T13:44:42.45228073Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.452266432Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=metas.plugins.grafana.app app=plugins
+t=2026-03-08T13:44:42.452976221Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.452939224Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=plugins.plugins.grafana.app app=plugins
+logger=grafana-apiserver t=2026-03-08T13:44:42.455709829Z level=info msg="Adding GroupVersion plugins.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:44:42.456975482Z level=info caller=logger.go:214 time=2026-03-08T13:44:42.456955801Z msg="Installed APIs for app" app=plugins
+t=2026-03-08T13:44:42.457848278Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.457833922Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:44:42.458603626Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.458590335Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:44:42.459119853Z level=warn caller=logger.go:224 time=2026-03-08T13:44:42.459101691Z msg="Cluster-scoped subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+logger=grafana-apiserver t=2026-03-08T13:44:42.461329774Z level=info msg="Adding GroupVersion example.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:44:42.46318441Z level=info msg="Adding GroupVersion example.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:44:42.464108357Z level=info caller=logger.go:214 time=2026-03-08T13:44:42.464090093Z msg="Installed APIs for app" app=example
+logger=grafana-apiserver t=2026-03-08T13:44:42.467749506Z level=info msg="Adding GroupVersion notifications.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:44:42.468822025Z level=info caller=logger.go:214 time=2026-03-08T13:44:42.46880315Z msg="Installed APIs for app" app=alerting-notifications
+t=2026-03-08T13:44:43.026806092Z level=info caller=logger.go:214 time=2026-03-08T13:44:43.026779256Z msg="App initialized" app=plugins
+t=2026-03-08T13:44:43.026986822Z level=info caller=logger.go:214 time=2026-03-08T13:44:43.026961624Z msg="App initialized" app=example
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.027097358Z level=info msg=starting module=plugins.store
+t=2026-03-08T13:44:43.027109445Z level=info caller=logger.go:214 time=2026-03-08T13:44:43.027089932Z msg="App initialized" app=alerting-notifications
+t=2026-03-08T13:44:43.027127413Z level=info caller=logger.go:214 time=2026-03-08T13:44:43.027089615Z msg="App initialized" app=playlist
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.030115657Z level=info msg=starting module=plugin.backgroundinstaller
+logger=plugin.backgroundinstaller t=2026-03-08T13:44:43.032755923Z level=info msg="Plugins installed" plugins=[]
+logger=plugin.backgroundinstaller t=2026-03-08T13:44:43.03383114Z level=info msg="Installing plugins" plugins="[{ID:grafana-lokiexplore-app Version: URL:} {ID:grafana-pyroscope-app Version: URL:} {ID:grafana-exploretraces-app Version: URL:} {ID:grafana-metricsdrilldown-app Version: URL:}]"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.034111396Z level=info msg=starting module=provisioning
+logger=provisioning.plugins t=2026-03-08T13:44:43.293909115Z level=error msg="Failed to read plugin provisioning files from directory" path=/etc/grafana/provisioning/plugins error="open /etc/grafana/provisioning/plugins: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:44:43.295140482Z level=error msg="can't read alerting provisioning files from directory" path=/etc/grafana/provisioning/alerting error="open /etc/grafana/provisioning/alerting: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:44:43.295596564Z level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2026-03-08T13:44:43.296204794Z level=info msg="finished to provision alerting"
+logger=dashboard-service t=2026-03-08T13:44:43.331476221Z level=info msg="not eligible for automated cleanup" reason="contains dashboards with allowUiUpdates"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:44:43.354316983Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:44:43.377423193Z level=info msg="Finished building index" elapsed=22.343086ms listRV=1772975625987983
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:44:43.378426686Z level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-03-08T13:54:43.378419002Z
+logger=provisioning.dashboard t=2026-03-08T13:44:43.429283044Z level=info msg="starting to provision dashboards"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:44:43.497381853Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:44:43.507014357Z level=info msg="Finished building index" elapsed=9.028922ms listRV=1772975625820010
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:44:43.507666074Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-03-08T13:54:43.507659701Z
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.593627738Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.595898756Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.597288505Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard t=2026-03-08T13:44:43.598697395Z level=warn msg="Failed to provision config" name=PerformanceOverviewDashboards error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.641933182Z level=info msg=starting module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642063484Z level=info msg=starting module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642155875Z level=info msg=starting module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642185728Z level=info msg=starting module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642222373Z level=info msg=starting module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.6423203Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642253174Z level=info msg=starting module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642359415Z level=info msg=starting module=*service.UsageStats
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642390794Z level=info msg=starting module=*store.standardStorageService
+logger=grafanaStorageLogger t=2026-03-08T13:44:43.650530831Z level=info msg="Storage starting"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.64244663Z level=info msg=starting module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642414996Z level=info msg=starting module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642461454Z level=info msg=starting module=*service.DashboardUpdater
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642426057Z level=info msg=starting module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642435455Z level=info msg=starting module=*store.dummyEntityEventsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642394561Z level=info msg=starting module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642420878Z level=info msg=starting module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642459919Z level=info msg=starting module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642498605Z level=info msg=starting module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642569901Z level=info msg=starting module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642582635Z level=info msg=starting module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.64254616Z level=info msg=starting module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642525237Z level=info msg=starting module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642592319Z level=info msg=starting module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642572633Z level=info msg=starting module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642607106Z level=info msg=starting module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642582347Z level=info msg=starting module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642621441Z level=info msg=starting module=*ssosettingsimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642558444Z level=info msg=starting module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642543861Z level=info msg=starting module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642610538Z level=info msg=starting module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642624359Z level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642727947Z level=info msg=starting module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.642511612Z level=info msg=starting module=*dynamic.KeyRetriever
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.643564399Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=ngalert t=2026-03-08T13:44:43.667909065Z level=info msg="Primary node, alert rule evaluation enabled"
+logger=ngalert.multiorg.alertmanager t=2026-03-08T13:44:43.667938465Z level=info msg="Starting MultiOrg Alertmanager"
+logger=app-registry t=2026-03-08T13:44:43.682742846Z level=info msg="app registry initialized"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:44:43.687911647Z level=info msg="All modules healthy"
+logger=ngalert.state.manager t=2026-03-08T13:44:43.690319047Z level=info msg="Warming state cache for startup"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.692490463Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.695941413Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:44:43.698264524Z level=warn msg="error watching folder: %w"
+logger=http.server t=2026-03-08T13:44:43.702236043Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=ngalert.state.manager t=2026-03-08T13:44:43.846514755Z level=info msg="State cache has been initialized" states=0 duration=156.193953ms
+logger=ngalert.scheduler t=2026-03-08T13:44:43.84786606Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2026-03-08T13:44:43.848663936Z level=info msg=starting component=ticker first_tick=2026-03-08T13:44:50Z
+logger=plugins.update.checker t=2026-03-08T13:44:44.016339491Z level=info msg="Update check succeeded" duration=343.146852ms
+logger=plugins.update.checker t=2026-03-08T13:44:44.017022331Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=grafana.update.checker t=2026-03-08T13:44:44.022570681Z level=info msg="Update check succeeded" duration=351.877083ms
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:44:45.964649433Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=172.18.0.1 time_ms=68 duration=68.274105ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2026-03-08T13:44:45.974405076Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/network-mgmt-dashboard address=grafana/dashboard/uid/network-mgmt-dashboard
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:13.697707474Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:13.700665311Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:13.701731507Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:13.703469721Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:45:13.71077271Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:45:43.689954828Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:43.695716415Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:43.697655036Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:43.698163559Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:45:43.698985212Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:45:53.746015299Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:45:53.752143604Z level=info msg="Finished building index" elapsed=5.496662ms listRV=1
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:45:53.752796202Z level=info msg="Storing index in cache" key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" expiration=2026-03-08T13:55:53.752789419Z
+logger=infra.usagestats t=2026-03-08T13:45:53.76276334Z level=info msg="Usage stats are ready to report"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:13.694107641Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:13.696577906Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:13.697215825Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:13.698604472Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:46:13.712599104Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:46:43.688681138Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:43.689943926Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:43.692141723Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:43.692775598Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:46:43.694466985Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:13.687055328Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:13.690557938Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:13.691026124Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:13.692384144Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:47:13.716252574Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:43.682527136Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:43.685248964Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:43.687510527Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:47:43.688870434Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:47:43.691166814Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:13.682764695Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:13.697196478Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:13.698527308Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:13.699821971Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:48:13.725091888Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:43.677683798Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:43.688370541Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:43.689138296Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:48:43.692340844Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:48:43.697346537Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:49:13.664367224Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:49:13.672457508Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:49:13.673373178Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:49:13.673738178Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:49:13.674517676Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=server t=2026-03-08T13:49:24.400652057Z level=info msg="Shutdown started" reason="System signal: terminated"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401090276Z level=info msg="module stopped" module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401166071Z level=info msg="module stopped" module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401246758Z level=info msg="module stopped" module=*store.standardStorageService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401283658Z level=info msg="module stopped" module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401299936Z level=info msg="module stopped" module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401296246Z level=info msg="module stopped" module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401316123Z level=info msg="module stopped" module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401328448Z level=info msg="module stopped" module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401367575Z level=info msg="module stopped" module=*ssosettingsimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401377749Z level=info msg="module stopped" module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401381583Z level=info msg="module stopped" module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.4013799Z level=info msg="module stopped" module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401407187Z level=info msg="module stopped" module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401427181Z level=info msg="module stopped" module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401442214Z level=info msg="module stopped" module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401460418Z level=info msg="module stopped" module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401461824Z level=info msg="module stopped" module=*service.DashboardUpdater
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401475419Z level=info msg="module stopped" module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401477069Z level=info msg="module stopped" module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401488559Z level=info msg="module stopped" module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401495269Z level=info msg="module stopped" module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401516096Z level=info msg="module stopped" module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401526814Z level=info msg="module stopped" module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401539632Z level=info msg="module stopped" module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401548118Z level=info msg="module stopped" module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401553099Z level=info msg="module stopped" module=*service.UsageStats
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401563619Z level=info msg="module stopped" module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401568077Z level=info msg="module stopped" module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401581101Z level=info msg="module stopped" module=*store.dummyEntityEventsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401584284Z level=info msg="module stopped" module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401617157Z level=info msg="module stopped" module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.401631379Z level=info msg="module stopped" module=*remotecache.RemoteCache
+logger=ngalert.scheduler t=2026-03-08T13:49:24.401656504Z level=info msg=stopped component=ticker last_tick=2026-03-08T13:49:20Z
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.407204116Z level=info msg="module stopped" module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.415806262Z level=info msg="module stopped" module=provisioning
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.416213409Z level=info msg="module stopped" module=plugin.backgroundinstaller
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.416835027Z level=info msg="module stopped" module=plugins.store
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.417425668Z level=info msg="module stopped" module=grafana-apiserver
+t=2026-03-08T13:49:24.417659139Z level=info caller=logger.go:214 time=2026-03-08T13:49:24.417629372Z msg="App runner exited without error" app=plugins
+t=2026-03-08T13:49:24.417678765Z level=info caller=logger.go:214 time=2026-03-08T13:49:24.417621823Z msg="App runner exited without error" app=example
+logger=grafana-apiserver t=2026-03-08T13:49:24.41766691Z level=info msg="StorageObjectCountTracker pruner is exiting"
+t=2026-03-08T13:49:24.41772925Z level=info caller=logger.go:214 time=2026-03-08T13:49:24.417710446Z msg="App runner exited without error" app=alerting-notifications
+t=2026-03-08T13:49:24.417743965Z level=info caller=logger.go:214 time=2026-03-08T13:49:24.417712812Z msg="App runner exited without error" app=playlist
+logger=tracing t=2026-03-08T13:49:24.417771082Z level=info msg="Closing tracing"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.419846819Z level=info msg="module stopped" module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.420287695Z level=info msg="All modules stopped"

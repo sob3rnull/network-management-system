@@ -288,26 +288,26 @@ groups:
             Equivalent to: SNMP agent not responding on UDP 161
             Recommended action: Verify exporter service status and network connectivity
 
-      # Alert: LogErrorBurst
-      # Simulates: Syslog error burst detection
-      # Description: Elevated error rate in logs indicates systemic issues
-      - alert: LogErrorBurst
-        expr: |
-          sum by (instance) (rate({job="varlogs"} |= "error" [5m])) > 10
-        for: 5m
-        labels:
-          severity: warning
-          domain: fault_management
-          snmp_equivalent: logErrorBurst
-        annotations:
-          summary: "High error rate in logs on {{ $labels.instance }}"
-          description: |
-            Simulated syslog error burst detection
-            Target: {{ $labels.instance }}
-            Error Rate: {{ $value | humanize }} errors/sec
-            Threshold: > 10 errors/sec
-            Equivalent to: syslog severity <= error (3)
-            Recommended action: Investigate application and system logs for root cause
+      # # Alert: LogErrorBurst
+      # # Simulates: Syslog error burst detection
+      # # Description: Elevated error rate in logs indicates systemic issues
+      # # - alert: LogErrorBurst
+      # #   expr: |
+      # #     sum by (instance) (rate({job="varlogs"} |= "error" [5m])) > 10
+      # #   for: 5m
+      # #   labels:
+      # #     severity: warning
+      #     domain: fault_management
+      #     snmp_equivalent: logErrorBurst
+      #   annotations:
+      #     summary: "High error rate in logs on {{ $labels.instance }}"
+      #     description: |
+      #       Simulated syslog error burst detection
+      #       Target: {{ $labels.instance }}
+      #       Error Rate: {{ $value | humanize }} errors/sec
+      #       Threshold: > 10 errors/sec
+      #       Equivalent to: syslog severity <= error (3)
+      #       Recommended action: Investigate application and system logs for root cause
 
       # ============================================
       # SERVICE-SPECIFIC HEALTH ALERTS
