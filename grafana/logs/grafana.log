@@ -2735,3 +2735,492 @@ t=2026-03-08T13:49:24.417743965Z level=info caller=logger.go:214 time=2026-03-08
 logger=tracing t=2026-03-08T13:49:24.417771082Z level=info msg="Closing tracing"
 logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.419846819Z level=info msg="module stopped" module=tracing
 logger=backgroundsvcs.managerAdapter t=2026-03-08T13:49:24.420287695Z level=info msg="All modules stopped"
+logger=settings t=2026-03-08T13:49:38.108377996Z level=info msg="Starting Grafana" version=12.4.0 commit=d1729c53a7f44e2e58947eb44eb896c2fb1c30b3 branch=release-12.4.0 compiled=2026-03-08T13:49:38Z
+logger=settings t=2026-03-08T13:49:38.110139929Z level=info msg="Unified migration configs enforced"
+logger=settings t=2026-03-08T13:49:38.110715717Z level=info msg="Enforcing mode 5 for resource in unified storage" resource=playlists.playlist.grafana.app
+logger=settings t=2026-03-08T13:49:38.111414396Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+logger=settings t=2026-03-08T13:49:38.111951093Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+logger=settings t=2026-03-08T13:49:38.112490265Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+logger=settings t=2026-03-08T13:49:38.113105184Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+logger=settings t=2026-03-08T13:49:38.11368393Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:49:38.114437696Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:49:38.115087498Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+logger=settings t=2026-03-08T13:49:38.115857651Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+logger=settings t=2026-03-08T13:49:38.117217394Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+logger=settings t=2026-03-08T13:49:38.117899663Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+logger=settings t=2026-03-08T13:49:38.118624164Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+logger=settings t=2026-03-08T13:49:38.11924731Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_REPORTING_ENABLED=false"
+logger=settings t=2026-03-08T13:49:38.119997502Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_UPDATES=true"
+logger=settings t=2026-03-08T13:49:38.120743078Z level=info msg="Config overridden from Environment variable" var="GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=true"
+logger=settings t=2026-03-08T13:49:38.121276451Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_USER=admin"
+logger=settings t=2026-03-08T13:49:38.121955193Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+logger=settings t=2026-03-08T13:49:38.122594408Z level=info msg="Config overridden from Environment variable" var="GF_AUTH_ANONYMOUS_ENABLED=false"
+logger=settings t=2026-03-08T13:49:38.12326255Z level=info msg="Config overridden from Environment variable" var="GF_LOG_MODE=console file"
+logger=settings t=2026-03-08T13:49:38.123947619Z level=info msg=Target target=[all]
+logger=settings t=2026-03-08T13:49:38.124567733Z level=info msg="Path Home" path=/usr/share/grafana
+logger=settings t=2026-03-08T13:49:38.12514547Z level=info msg="Path Data" path=/var/lib/grafana
+logger=settings t=2026-03-08T13:49:38.125651643Z level=info msg="Path Logs" path=/var/log/grafana
+logger=settings t=2026-03-08T13:49:38.126523393Z level=info msg="Path Plugins" path=/var/lib/grafana/plugins
+logger=settings t=2026-03-08T13:49:38.127269186Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+logger=settings t=2026-03-08T13:49:38.127969986Z level=info msg="App mode production"
+logger=featuremgmt t=2026-03-08T13:49:38.129847392Z level=info msg=FeatureToggles improvedExternalSessionHandlingSAML=true preventPanelChromeOverflow=true lokiLabelNamesQueryApi=true awsAsyncQueryCaching=true influxdbBackendMigration=true lokiQuerySplitting=true cloudWatchNewLabelParsing=true azureResourcePickerUpdates=true alertingSaveStateCompressed=true improvedExternalSessionHandling=true alertingUIOptimizeReducer=true annotationPermissionUpdate=true logsContextDatasourceUi=true alertingQueryAndExpressionsStepMode=true alertingMigrationUI=true alertingRulePermanentlyDelete=true alertingNotificationsStepMode=true cloudWatchCrossAccountQuerying=true newPanelPadding=true newFiltersUI=true newLogsPanel=true alertingImportYAMLUI=true timeRangePan=true publicDashboardsScene=true prometheusAzureOverrideAudience=true useSessionStorageForRedirection=true dashboardScene=true cloudWatchRoundUpEndTime=true kubernetesDashboards=true alertRuleRestore=true grafanaconThemes=true alertingUseNewSimplifiedRoutingHashAlgorithm=true grafanaAssistantInProfilesDrilldown=true enableSCIM=true azureMonitorPrometheusExemplars=true onlyStoreActionSets=true azureMonitorEnableUserAuth=true logsExploreTableVisualisation=true logsPanelControls=true alertingRuleVersionHistoryRestore=true newTimeRangeZoomShortcuts=true alertingRuleRecoverDeleted=true awsDatasourcesTempCredentials=true alertingBulkActionsInUI=true dashgpt=true sharingDashboardImage=true
+logger=sqlstore t=2026-03-08T13:49:38.131255107Z level=info msg="Connecting to DB" dbtype=sqlite3
+logger=sqlstore t=2026-03-08T13:49:38.131887225Z level=info msg="Using SQLite driver" driver="mattn/go-sqlite3 (CGO enabled)"
+logger=migrator t=2026-03-08T13:49:38.184420167Z level=info msg="Locking database"
+logger=migrator t=2026-03-08T13:49:38.185031848Z level=info msg="Starting DB migrations"
+logger=migrator t=2026-03-08T13:49:38.262249834Z level=info msg="migrations completed" performed=0 skipped=710 duration=1.298873ms
+logger=migrator t=2026-03-08T13:49:38.268136181Z level=info msg="Unlocking database"
+logger=secrets t=2026-03-08T13:49:38.2733542Z level=info msg="Envelope encryption state" currentprovider=secretKey.v1
+logger=plugin.angulardetectorsprovider.dynamic t=2026-03-08T13:49:43.581339294Z level=info msg="Restored cache from database" duration=6.996019ms
+logger=accesscontrol.service t=2026-03-08T13:49:43.592738947Z level=info msg="Starting migration to remove deprecated permissions" migration=removeDeprecatedPermissions
+logger=accesscontrol.service t=2026-03-08T13:49:43.606361466Z level=info msg="Completed migration to remove deprecated permissions" migration=removeDeprecatedPermissions totalRemoved=0 duration=13.622405ms
+logger=plugin.store t=2026-03-08T13:49:43.607312884Z level=info msg="Loading plugins..."
+logger=plugins.registration t=2026-03-08T13:49:51.939209562Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
+logger=plugins.registration t=2026-03-08T13:49:54.935691795Z level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app
+logger=plugins.registration t=2026-03-08T13:49:58.932499822Z level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app
+logger=plugins.registration t=2026-03-08T13:50:01.314868397Z level=info msg="Plugin registered" pluginId=grafana-pyroscope-app
+logger=plugin.store t=2026-03-08T13:50:01.315711703Z level=info msg="Plugins loaded" count=57 duration=17.711615386s
+logger=secret-migrator t=2026-03-08T13:50:01.324075419Z level=info msg="Locking database"
+logger=secret-migrator t=2026-03-08T13:50:01.325021739Z level=info msg="Starting DB migrations"
+logger=secret-migrator t=2026-03-08T13:50:01.336667786Z level=info msg="migrations completed" performed=0 skipped=33 duration=108.738µs
+logger=secret-migrator t=2026-03-08T13:50:01.341185415Z level=info msg="Unlocking database"
+logger=resource-db t=2026-03-08T13:50:01.358152576Z level=info msg="Using database section" db_type=sqlite3
+logger=resource-db t=2026-03-08T13:50:01.360805711Z level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+logger=resource-migrator t=2026-03-08T13:50:01.402380683Z level=info msg="Locking database"
+logger=resource-migrator t=2026-03-08T13:50:01.40316641Z level=info msg="Starting DB migrations"
+logger=resource-migrator t=2026-03-08T13:50:01.45344009Z level=info msg="migrations completed" performed=0 skipped=41 duration=123.223µs
+logger=resource-migrator t=2026-03-08T13:50:01.460429834Z level=info msg="Unlocking database"
+t=2026-03-08T13:50:01.461752901Z level=info caller=logger.go:214 time=2026-03-08T13:50:01.461721206Z msg="Using channel notifier" logger=sql-resource-server
+logger=resource-search t=2026-03-08T13:50:01.470477781Z level=info msg="search index initialized" duration_secs=0 total_docs=0
+logger=storage.unified.migrations t=2026-03-08T13:50:01.49807997Z level=info msg="Running migrations for unified storage"
+logger=storage.unified.migrations t=2026-03-08T13:50:01.505493323Z level=info msg="Auto-migration already completed, enabling mode 5 for resources" migration=folders-dashboards
+logger=storage.unified.migrations t=2026-03-08T13:50:01.506686045Z level=info msg="Migration is disabled in config, skipping" migration=shorturls
+logger=unifiedstorage-migrator t=2026-03-08T13:50:01.507490234Z level=info msg="Locking database"
+logger=unifiedstorage-migrator t=2026-03-08T13:50:01.508101575Z level=info msg="Starting DB migrations"
+logger=unifiedstorage-migrator t=2026-03-08T13:50:01.521154969Z level=info msg="migrations completed" performed=0 skipped=3 duration=54.72µs
+logger=unifiedstorage-migrator t=2026-03-08T13:50:01.528564569Z level=info msg="Unlocking database"
+logger=storage.unified.migrations t=2026-03-08T13:50:01.529421889Z level=info msg="Unified storage migrations completed successfully"
+logger=annotations t=2026-03-08T13:50:01.565182107Z level=info msg="Starting annotation dashboard_uid migration in background"
+logger=annotations t=2026-03-08T13:50:01.566039297Z level=info msg="Starting batched dashboard_uid migration for annotations (newest first)" batchSize=5000
+logger=annotations t=2026-03-08T13:50:01.575418161Z level=info msg="Completed dashboard_uid migration for annotations" totalUpdated=0
+logger=annotations t=2026-03-08T13:50:01.576318201Z level=info msg="Annotation dashboard_uid migration completed successfully"
+logger=live.push_http t=2026-03-08T13:50:01.618951349Z level=info msg="Live Push Gateway initialization"
+logger=ngalert.notifier t=2026-03-08T13:50:01.652492121Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.notifier component=alertmanager orgID=1 t=2026-03-08T13:50:01.661793767Z level=info msg="Applying new configuration to Alertmanager" configHash=166dbc8552660bc83256def4ec6c992d
+logger=ngalert.notifier t=2026-03-08T13:50:01.662694987Z level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.writer t=2026-03-08T13:50:01.718961223Z level=info msg="Setting up remote write using data sources" timeout=30s default_datasource_uid=
+logger=ngalert t=2026-03-08T13:50:01.719858906Z level=info msg="Using protobuf-based alert instance store"
+logger=ngalert.state.manager.persist t=2026-03-08T13:50:01.720500321Z level=info msg="Using sync rule state persister (compressed)"
+logger=query_data t=2026-03-08T13:50:01.722674203Z level=info msg="Query Service initialization"
+logger=infra.usagestats.collector t=2026-03-08T13:50:01.732913626Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:01.947609183Z level=info msg=starting module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:01.948507726Z level=info msg=starting module=grafana-apiserver
+t=2026-03-08T13:50:02.316839764Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.316822385Z msg="Zanzana is not enabled; skipping folder propagation hooks"
+logger=grafana-apiserver t=2026-03-08T13:50:02.319938406Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.325918779Z level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.327991709Z level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.329703152Z level=info msg="Adding GroupVersion preferences.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.33200142Z level=info msg="Adding GroupVersion collections.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.333230645Z level=info msg="Adding GroupVersion features.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.341908413Z level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.343575294Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.346072878Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.357350253Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+t=2026-03-08T13:50:02.358625252Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.358603701Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+t=2026-03-08T13:50:02.359435322Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.3594162Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=playlists.playlist.grafana.app app=playlist
+logger=grafana-apiserver t=2026-03-08T13:50:02.361669457Z level=info msg="Adding GroupVersion playlist.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.363355588Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:50:02.364179308Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.364159392Z msg="Installed APIs for app" app=playlist
+t=2026-03-08T13:50:02.365589573Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.365566024Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=plugins.plugins.grafana.app app=plugins
+t=2026-03-08T13:50:02.366354449Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.366330596Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=metas.plugins.grafana.app app=plugins
+logger=grafana-apiserver t=2026-03-08T13:50:02.369638125Z level=info msg="Adding GroupVersion plugins.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:50:02.370565448Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.370548059Z msg="Installed APIs for app" app=plugins
+t=2026-03-08T13:50:02.3713086Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.371294988Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:50:02.371956916Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.371944035Z msg="Cluster-scoped subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+t=2026-03-08T13:50:02.372603387Z level=warn caller=logger.go:224 time=2026-03-08T13:50:02.372583185Z msg="Cluster-scoped status subresource without explicit ClusterScopedStorageAuthorizerProvider. Authorization relies on API-level authorizer only." resource=examples.example.grafana.app app=example
+logger=grafana-apiserver t=2026-03-08T13:50:02.375197567Z level=info msg="Adding GroupVersion example.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-03-08T13:50:02.377125201Z level=info msg="Adding GroupVersion example.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:50:02.37806859Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.378049001Z msg="Installed APIs for app" app=example
+logger=grafana-apiserver t=2026-03-08T13:50:02.381959212Z level=info msg="Adding GroupVersion notifications.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-03-08T13:50:02.382895098Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.382874098Z msg="Installed APIs for app" app=alerting-notifications
+t=2026-03-08T13:50:02.904088428Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.904060271Z msg="App initialized" app=plugins
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:02.904209181Z level=info msg=starting module=plugins.store
+t=2026-03-08T13:50:02.904254173Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.904227412Z msg="App initialized" app=playlist
+t=2026-03-08T13:50:02.904311855Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.904303967Z msg="App initialized" app=example
+t=2026-03-08T13:50:02.90439752Z level=info caller=logger.go:214 time=2026-03-08T13:50:02.904379284Z msg="App initialized" app=alerting-notifications
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:02.906751568Z level=info msg=starting module=plugin.backgroundinstaller
+logger=plugin.backgroundinstaller t=2026-03-08T13:50:02.911218077Z level=info msg="Plugins installed" plugins=[]
+logger=plugin.backgroundinstaller t=2026-03-08T13:50:02.912134885Z level=info msg="Installing plugins" plugins="[{ID:grafana-lokiexplore-app Version: URL:} {ID:grafana-pyroscope-app Version: URL:} {ID:grafana-exploretraces-app Version: URL:} {ID:grafana-metricsdrilldown-app Version: URL:}]"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:02.912428453Z level=info msg=starting module=provisioning
+logger=provisioning.plugins t=2026-03-08T13:50:03.110205934Z level=error msg="Failed to read plugin provisioning files from directory" path=/etc/grafana/provisioning/plugins error="open /etc/grafana/provisioning/plugins: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:50:03.111502074Z level=error msg="can't read alerting provisioning files from directory" path=/etc/grafana/provisioning/alerting error="open /etc/grafana/provisioning/alerting: no such file or directory"
+logger=provisioning.alerting t=2026-03-08T13:50:03.112058225Z level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2026-03-08T13:50:03.112871966Z level=info msg="finished to provision alerting"
+logger=dashboard-service t=2026-03-08T13:50:03.14424104Z level=info msg="not eligible for automated cleanup" reason="contains dashboards with allowUiUpdates"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:50:03.164923592Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:50:03.184745645Z level=info msg="Finished building index" elapsed=19.165328ms listRV=1772975625987983
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T13:50:03.185333172Z level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-03-08T14:00:03.185328773Z
+logger=provisioning.dashboard t=2026-03-08T13:50:03.233550256Z level=info msg="starting to provision dashboards"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:50:03.303148168Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:50:03.313876537Z level=info msg="Finished building index" elapsed=10.122764ms listRV=1772975625820010
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T13:50:03.314599832Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-03-08T14:00:03.314592674Z
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.383079417Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.385390562Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.386131458Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard t=2026-03-08T13:50:03.387262907Z level=warn msg="Failed to provision config" name=PerformanceOverviewDashboards error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417277602Z level=info msg=starting module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417344303Z level=info msg=starting module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417456765Z level=info msg=starting module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.41746922Z level=info msg=starting module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.41747851Z level=info msg=starting module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417486843Z level=info msg=starting module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417495132Z level=info msg=starting module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417505422Z level=info msg=starting module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417515587Z level=info msg=starting module=*store.dummyEntityEventsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417610029Z level=info msg=starting module=*ssosettingsimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417564315Z level=info msg=starting module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417601977Z level=info msg=starting module=*store.standardStorageService
+logger=grafanaStorageLogger t=2026-03-08T13:50:03.431124535Z level=info msg="Storage starting"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417621164Z level=info msg=starting module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417650412Z level=info msg=starting module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417653915Z level=info msg=starting module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.41763371Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417642734Z level=info msg=starting module=*service.UsageStats
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417645602Z level=info msg=starting module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417311498Z level=info msg=starting module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417674497Z level=info msg=starting module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417686047Z level=info msg=starting module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417634673Z level=info msg=starting module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417678796Z level=info msg=starting module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417690725Z level=info msg=starting module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417700474Z level=info msg=starting module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417712124Z level=info msg=starting module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.41770787Z level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417727182Z level=info msg=starting module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417734603Z level=info msg=starting module=*loginattemptimpl.Service
+logger=ngalert.multiorg.alertmanager t=2026-03-08T13:50:03.452673893Z level=info msg="Starting MultiOrg Alertmanager"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417759793Z level=info msg=starting module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417765769Z level=info msg=starting module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417807883Z level=info msg=starting module=*service.DashboardUpdater
+logger=app-registry t=2026-03-08T13:50:03.419442956Z level=info msg="app registry initialized"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.419365915Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=ngalert t=2026-03-08T13:50:03.452536104Z level=info msg="Primary node, alert rule evaluation enabled"
+logger=ngalert.state.manager t=2026-03-08T13:50:03.463877077Z level=info msg="Warming state cache for startup"
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.417751579Z level=info msg=starting module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-03-08T13:50:03.466377418Z level=info msg="All modules healthy"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.470576686Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.47248329Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:03.474938714Z level=warn msg="error watching folder: %w"
+logger=http.server t=2026-03-08T13:50:03.495043182Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=ngalert.state.manager t=2026-03-08T13:50:03.595813409Z level=info msg="State cache has been initialized" states=0 duration=131.936151ms
+logger=ngalert.scheduler t=2026-03-08T13:50:03.596408047Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2026-03-08T13:50:03.597058576Z level=info msg=starting component=ticker first_tick=2026-03-08T13:50:10Z
+logger=plugins.update.checker t=2026-03-08T13:50:03.871336439Z level=info msg="Update check succeeded" duration=436.946817ms
+logger=plugins.update.checker t=2026-03-08T13:50:03.872797738Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=grafana.update.checker t=2026-03-08T13:50:03.873546247Z level=info msg="Update check succeeded" duration=416.918652ms
+logger=context userId=1 orgId=1 uname=admin t=2026-03-08T13:50:12.096909586Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=172.18.0.1 time_ms=186 duration=186.229492ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2026-03-08T13:50:12.106234746Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/network-mgmt-dashboard address=grafana/dashboard/uid/network-mgmt-dashboard
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:33.475284367Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:33.47761422Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:33.478417891Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:50:33.481577931Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:50:33.495751534Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:03.472164238Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:03.47470841Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:03.475357668Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:03.476800529Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:51:03.524364827Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:33.468535114Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:33.478097222Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:33.478491933Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=dashboard-service t=2026-03-08T13:51:33.478689289Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:51:33.484459147Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:51:35.517213833Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:51:35.525200846Z level=info msg="Finished building index" elapsed=7.048192ms listRV=1
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories size=0 reason=getStats t=2026-03-08T13:51:35.525765237Z level=info msg="Storing index in cache" key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" expiration=2026-03-08T14:01:35.525759345Z
+logger=infra.usagestats t=2026-03-08T13:51:35.535214146Z level=info msg="Usage stats are ready to report"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:03.466047525Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:03.467490434Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:03.468197209Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:03.473116369Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:52:03.479009992Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:33.462823657Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:33.464286601Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:33.464753657Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:52:33.467246454Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:52:33.475805552Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:03.46041211Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:03.463241834Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:03.464138824Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=dashboard-service t=2026-03-08T13:53:03.464759179Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:03.466082789Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:33.456931855Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:33.458111503Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:33.458462746Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:53:33.459105551Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:53:33.459538584Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T13:54:03.450392698Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:03.453477193Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:03.45408214Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:03.454285784Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:03.454686384Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:33.452686438Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:33.466384317Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:33.467687465Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:54:33.46923058Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:54:33.486615691Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:03.449384916Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:55:03.45040371Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:03.451908885Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:03.452659787Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:03.453996813Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:33.445294839Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:33.449063006Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:33.449552392Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:55:33.450664865Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:55:33.459816197Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:03.447584534Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:03.449908709Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:03.450785034Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:03.452976296Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:56:03.457378649Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:33.439667895Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:33.4419297Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:33.442658014Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:56:33.445849041Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:56:33.455121044Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:03.435799844Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:03.437253958Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:03.437634976Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:03.453040039Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:57:03.457254774Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:33.434015377Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:33.43837885Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:33.439282241Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:57:33.441000596Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:57:33.450530925Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:03.430188136Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:03.431609654Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:03.431968304Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:03.432495501Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:58:03.457361087Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:33.426905291Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:33.429714296Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:33.430222467Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:58:33.431911246Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:58:33.433838632Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:03.42470818Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:03.426992736Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:03.42798191Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:03.428883267Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:59:03.44310507Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:33.423128038Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:33.424685253Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:33.425866502Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T13:59:33.426655132Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T13:59:33.485689348Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:03.418721659Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:03.428358756Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:03.428888771Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:03.429950676Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:00:03.482434201Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=cleanup t=2026-03-08T14:00:03.623937491Z level=info msg="Completed cleanup jobs" duration=220.246247ms
+logger=plugins.update.checker t=2026-03-08T14:00:04.183778606Z level=info msg="Update check succeeded" duration=368.283158ms
+logger=plugins.update.checker t=2026-03-08T14:00:04.184698925Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:33.416373957Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:33.418923238Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:33.419661397Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:00:33.431438121Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:00:33.447445013Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:03.413654804Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:03.415535626Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:03.416653023Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:03.418050267Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:01:03.433953315Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:33.409511741Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:33.411640478Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:33.412269967Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:01:33.413388264Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:01:33.437749697Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=bleve-backend t=2026-03-08T14:02:01.288139611Z level=info msg="index evicted from cache" reason=expired key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" storage=memory
+logger=bleve-backend t=2026-03-08T14:02:01.28991968Z level=info msg="index evicted from cache" reason=expired key="{Namespace:default Group:folder.grafana.app Resource:folders}" storage=memory
+logger=bleve-backend t=2026-03-08T14:02:01.291363907Z level=info msg="index evicted from cache" reason=expired key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" storage=memory
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:03.410213653Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:03.412328766Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:03.412896022Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:03.413809936Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:02:03.418672969Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:33.404326465Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:33.409877694Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:33.41054644Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:02:33.41198168Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:02:33.426069001Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:03.40098762Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:03.402753728Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:03.404092727Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:03.406508307Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:03:03.419905876Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:33.399668007Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:33.401765747Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:33.402321231Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:03:33.403368232Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:03:33.408989411Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T14:04:03.388943518Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:03.394224801Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:03.395247959Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:03.395586344Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:03.39609446Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:33.393124562Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:33.39589106Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:33.396925552Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:04:33.400901705Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:04:33.415670234Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:03.38892036Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:03.390838081Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:03.39142525Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:03.39245936Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:05:03.424440888Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:33.385953127Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:33.393578714Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:33.394198596Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:05:33.394939917Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:05:33.400004638Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:03.382999482Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:03.385712152Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:03.386683322Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:03.388088665Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:06:03.404633577Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T14:06:33.374982104Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:33.379879303Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:33.381646441Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:33.382437431Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:06:33.383319693Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:03.378195052Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:03.380415165Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:03.38105988Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:03.382053135Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:07:03.386613656Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:33.373336841Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:33.375732282Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:33.37631507Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:07:33.377195553Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:07:33.383381799Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:03.375594119Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:03.377621213Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:03.378253939Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:03.379480306Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:08:03.391166155Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:33.368642318Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:33.371047305Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:33.372063867Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:08:33.377699403Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:08:33.402309168Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:03.36608607Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:03.369465906Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:03.370431643Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:03.372177065Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:09:03.391001652Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:33.373202954Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:33.377376609Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:33.378133955Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:09:33.379284497Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:09:33.3866348Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:03.360828629Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:03.362634839Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:03.363244992Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:03.364199047Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:10:03.395905888Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=cleanup t=2026-03-08T14:10:03.583846776Z level=info msg="Completed cleanup jobs" duration=237.80892ms
+logger=plugins.update.checker t=2026-03-08T14:10:04.130541122Z level=info msg="Update check succeeded" duration=372.414583ms
+logger=plugins.update.checker t=2026-03-08T14:10:04.131392525Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:33.359666883Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:33.361874829Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:33.362389676Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:10:33.363382768Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:10:33.369020816Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:03.353846014Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:03.354826067Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:03.355328666Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:03.356179381Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:11:03.358319237Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T14:11:06.956345592Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T14:11:06.984027437Z level=info msg="Finished building index" elapsed=26.337122ms listRV=1772975625987983
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards size=1 reason=search t=2026-03-08T14:11:06.985993715Z level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-03-08T14:21:06.985980884Z
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T14:11:07.036173782Z level=info msg="Building index using memory"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T14:11:07.044712539Z level=info msg="Finished building index" elapsed=8.063858ms listRV=1772975625820010
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders size=1 reason=search t=2026-03-08T14:11:07.04520972Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-03-08T14:21:07.045205121Z
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:33.351895556Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:33.357148396Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:33.358100328Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:11:33.359824296Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:11:33.371198277Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:03.349362947Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:03.351580274Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:03.352284528Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:03.353875579Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:12:03.372179464Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:33.345651906Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:33.348570781Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:33.3491498Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:12:33.350270843Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:12:33.354806348Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:03.343226225Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:03.345623668Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:03.34634822Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:03.347539036Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:13:03.363793354Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:33.340912732Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:33.343256429Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:33.344372277Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:13:33.345967834Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:13:33.362260424Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:03.337966988Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:03.339169195Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:03.339740317Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:03.340537376Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:14:03.343313143Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:33.336174696Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:33.338793124Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:33.33941533Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:14:33.342286581Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:14:33.364073239Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T14:15:03.33148163Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:03.331704543Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:03.333966368Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:03.334455784Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:03.335373214Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:33.329313244Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:33.331599789Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:33.332534065Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:15:33.333858325Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:15:33.355582458Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:03.328096999Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:03.329950964Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:03.33053095Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:03.332107542Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:16:03.336460276Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=dashboard-service t=2026-03-08T14:16:33.323013607Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:33.324085439Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:33.325429715Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:33.32591817Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:16:33.326908682Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:03.321382078Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:03.323860654Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:03.325173528Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:03.326735496Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:17:03.350133004Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:33.318547893Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:33.320826646Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:33.321401833Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:17:33.322492459Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:17:33.326015675Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:03.315590711Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:03.318192327Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:03.31914799Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:03.320625169Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:18:03.344526518Z level=info msg="No last resource version found, starting from scratch" orgID=1
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:33.315134146Z level=error msg="Cannot read directory" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:33.322637095Z level=error msg="Failed to read content of symlinked path" path=/var/lib/grafana/dashboards/performance_overview error="lstat /var/lib/grafana/dashboards: no such file or directory"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:33.324861843Z level=info msg="falling back to original path due to EvalSymlink/Abs failure"
+logger=provisioning.dashboard type=file name=PerformanceOverviewDashboards t=2026-03-08T14:18:33.330043969Z level=error msg="failed to walk provisioned dashboards" error="stat /var/lib/grafana/dashboards/performance_overview: no such file or directory"
+logger=dashboard-service t=2026-03-08T14:18:33.360131152Z level=info msg="No last resource version found, starting from scratch" orgID=1
