@@ -1,0 +1,118 @@
+# Alertmanager Configuration
+# This component simulates an SNMP Trap Receiver (RFC 1215)
+# It receives alert notifications from Prometheus and routes them based on severity
+# Similar to how SNMP managers process trap PDUs with varying severity levels
+
+global:
+  # Global configuration
+  resolve_timeout: 5m
+  # In a production NMS, this would be the SMTP server for email notifications
+  # smtp_smarthost: 'localhost:25'
+  # smtp_from: 'alertmanager@monitoring.local'
+
+# Route tree for alert distribution
+# This implements a hierarchical routing structure similar to SNMP trap filters
+route:
+  # Default receiver for all alerts
+  receiver: 'default-receiver'
+  
+  # Group alerts by these labels to reduce notification noise
+  # Similar to SNMP trap correlation in enterprise NMS systems
+  group_by: ['alertname', 'cluster', 'service']
+  
+  # Wait time before sending initial notification
+  # Allows for alert aggregation (similar to SNMP trap storm prevention)
+  group_wait: 10s
+  
+  # Time to wait before sending notification about new alerts in existing group
+  group_interval: 10s
+  
+  # Time to wait before resending notification for alerts
+  repeat_interval: 12h
+  
+  # Child routes with severity-based filtering
+  # Maps to SNMP severity levels: critical, major, minor, warning, informational
+  routes:
+    # CRITICAL ALERTS - Immediate notification required
+    # Equivalent to SNMP severity level: Critical (1)
+    # Examples: linkDown, systemRestart, authenticationFailure
+    - match:
+        severity: critical
+      receiver: 'critical-receiver'
+      group_wait: 0s
+      group_interval: 1m
+      repeat_interval: 4h
+      continue: false  # Stop processing other routes for critical alerts
+    
+    # WARNING ALERTS - Grouped notification
+    # Equivalent to SNMP severity level: Major (2) or Warning (4)
+    # Examples: highCPU, highMemory, risingThreshold
+    - match:
+        severity: warning
+      receiver: 'warning-receiver'
+      group_wait: 30s
+      group_interval: 5m
+      repeat_interval: 8h
+      continue: true
+    
+    # INFO ALERTS - Aggregated notifications
+    # Equivalent to SNMP severity level: Informational (6)
+    # Examples: configurationChange, normalOperation
+    - match:
+        severity: info
+      receiver: 'info-receiver'
+      group_wait: 5m
+      group_interval: 10m
+      repeat_interval: 24h
+
+# Inhibition rules prevent certain alerts from firing when others are active
+# This simulates SNMP alarm correlation and dependency handling
+inhibit_rules:
+  # If a node is down, don't alert on services running on that node
+  # Similar to SNMP correlation: if linkDown, suppress related ifInErrors
+  - source_match:
+      severity: 'critical'
+      alertname: 'NodeDown'
+    target_match:
+      severity: 'warning'
+    equal: ['instance']
+  
+  # If critical alert is firing, suppress warning alerts for same resource
+  - source_match:
+      severity: 'critical'
+    target_match:
+      severity: 'warning'
+    equal: ['instance', 'alertname']
+
+# Receiver definitions
+# In production, these would integrate with PagerDuty, Slack, email, etc.
+# For academic demonstration, using webhook receivers or console logging
+receivers:
+  - name: 'default-receiver'
+    # Default receiver - logs to console
+    # webhook_configs:
+    #   - url: 'http://localhost:5001/webhook'
+  
+  - name: 'critical-receiver'
+    # Critical severity receiver - immediate action required
+    # Simulates SNMP trap with severity=critical being sent to NOC
+    # In production: PagerDuty, SMS, phone call
+    # webhook_configs:
+    #   - url: 'http://localhost:5001/critical'
+    #     send_resolved: true
+  
+  - name: 'warning-receiver'
+    # Warning severity receiver - investigation needed
+    # Simulates SNMP trap with severity=major/warning
+    # In production: Email, Slack, ticketing system
+    # webhook_configs:
+    #   - url: 'http://localhost:5001/warning'
+    #     send_resolved: true
+  
+  - name: 'info-receiver'
+    # Informational receiver - FYI notifications
+    # Simulates SNMP trap with severity=informational
+    # In production: Email digest, dashboard updates
+    # webhook_configs:
+    #   - url: 'http://localhost:5001/info'
+    #     send_resolved: false

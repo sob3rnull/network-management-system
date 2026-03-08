@@ -1,0 +1,16 @@
+apiVersion: 1
+
+# Dashboard provisioning configuration
+# Implements Configuration Management principle from FCAPS
+# Dashboards are provisioned as code, ensuring version control and repeatability
+providers:
+- name: 'NetworkManagementDashboards'
+  orgId: 1
+  folder: 'Network Management'
+  type: file
+  disableDeletion: false
+  editable: true
+  updateIntervalSeconds: 10
+  allowUiUpdates: true
+  options:
+    path: /etc/grafana/provisioning/dashboards/files

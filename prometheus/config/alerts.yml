@@ -1,0 +1,352 @@
+# Prometheus Alert Rules
+# These rules implement threshold-based monitoring similar to SNMP trap generation
+# and RMON (Remote Monitoring) alarm mechanisms as defined in RFC 2819
+#
+# Each alert simulates specific SNMP trap types:
+# - linkDown/linkUp (RFC 1215)
+# - risingAlarm/fallingAlarm (RMON RFC 2819)
+# - authenticationFailure (SNMP v2c/v3)
+# - thresholdCrossing (custom enterprise traps)
+
+groups:
+  - name: network_management_alerts
+    interval: 15s
+    rules:
+
+      # ============================================
+      # FAULT MANAGEMENT ALERTS
+      # Simulating SNMP linkDown and device failure traps
+      # ============================================
+
+      # Alert: NodeDown
+      # Simulates: SNMP linkDown trap (RFC 1215, generic-trap 2)
+      # Description: Target unreachable - equivalent to ifOperStatus down(2)
+      - alert: NodeDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: critical
+          domain: fault_management
+          snmp_equivalent: linkDown
+        annotations:
+          summary: "Node {{ $labels.instance }} is down"
+          description: |
+            Simulated SNMP linkDown event (RFC 1215)
+            Target: {{ $labels.instance }}
+            Job: {{ $labels.job }}
+            Status: unreachable for > 1 minute
+            OID equivalent: ifOperStatus.{{ $labels.instance }} = down(2)
+            Recommended action: Check network connectivity and device status
+
+      # Alert: HighCPUUsage
+      # Simulates: RMON risingAlarm for CPU utilization threshold
+      # Description: CPU usage exceeds 80% - performance degradation warning
+      - alert: HighCPUUsage
+        expr: |
+          100 - (avg by (instance) (irate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 5m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: risingAlarm
+        annotations:
+          summary: "High CPU usage on {{ $labels.instance }}"
+          description: |
+            Simulated RMON risingAlarm event (RFC 2819)
+            Target: {{ $labels.instance }}
+            Current CPU Usage: {{ $value | humanize }}%
+            Threshold: 80%
+            Duration: > 5 minutes
+            OID equivalent: hrProcessorLoad > risingThreshold
+            Recommended action: Investigate high CPU consuming processes
+
+      # Alert: CriticalCPUUsage
+      # Simulates: SNMP enterprise-specific critical threshold trap
+      # Description: CPU usage exceeds 95% - immediate intervention required
+      - alert: CriticalCPUUsage
+        expr: |
+          100 - (avg by (instance) (irate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 95
+        for: 2m
+        labels:
+          severity: critical
+          domain: performance_management
+          snmp_equivalent: criticalThreshold
+        annotations:
+          summary: "Critical CPU usage on {{ $labels.instance }}"
+          description: |
+            Simulated critical threshold exceeded trap
+            Target: {{ $labels.instance }}
+            Current CPU Usage: {{ $value | humanize }}%
+            Threshold: 95%
+            Duration: > 2 minutes
+            Recommended action: Immediate load reduction or failover required
+
+      # Alert: HighMemoryUsage
+      # Simulates: RMON risingAlarm for memory utilization
+      # Description: Memory usage exceeds 85% threshold
+      - alert: HighMemoryUsage
+        expr: |
+          (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: risingAlarm
+        annotations:
+          summary: "High memory usage on {{ $labels.instance }}"
+          description: |
+            Simulated RMON risingAlarm for memory threshold
+            Target: {{ $labels.instance }}
+            Current Memory Usage: {{ $value | humanize }}%
+            Threshold: 85%
+            Duration: > 5 minutes
+            OID equivalent: hrStorageUsed/hrStorageSize > risingThreshold
+            Recommended action: Investigate memory-intensive processes or add capacity
+
+      # Alert: DiskSpaceLow
+      # Simulates: SNMP storage capacity threshold trap
+      # Description: Filesystem usage exceeds 80% - storage management required
+      - alert: DiskSpaceLow
+        expr: |
+          (node_filesystem_avail_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"} / 
+           node_filesystem_size_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"}) * 100 < 20
+        for: 10m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: storageThreshold
+        annotations:
+          summary: "Low disk space on {{ $labels.instance }}"
+          description: |
+            Simulated storage capacity threshold trap
+            Target: {{ $labels.instance }}
+            Mountpoint: {{ $labels.mountpoint }}
+            Available Space: {{ $value | humanize }}%
+            Threshold: < 20% remaining
+            OID equivalent: hrStorageAllocationUnits threshold
+            Recommended action: Clean up disk space or expand storage
+
+      # Alert: DiskSpaceCritical
+      # Simulates: Critical storage exhaustion trap
+      # Description: Filesystem usage exceeds 90% - immediate action required
+      - alert: DiskSpaceCritical
+        expr: |
+          (node_filesystem_avail_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"} / 
+           node_filesystem_size_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"}) * 100 < 10
+        for: 5m
+        labels:
+          severity: critical
+          domain: performance_management
+          snmp_equivalent: criticalStorageThreshold
+        annotations:
+          summary: "Critical disk space on {{ $labels.instance }}"
+          description: |
+            Simulated critical storage exhaustion trap
+            Target: {{ $labels.instance }}
+            Mountpoint: {{ $labels.mountpoint }}
+            Available Space: {{ $value | humanize }}%
+            Threshold: < 10% remaining
+            Recommended action: Immediate storage cleanup or expansion required
+
+      # ============================================
+      # NETWORK PERFORMANCE ALERTS
+      # Simulating RMON network traffic threshold events
+      # ============================================
+
+      # Alert: HighNetworkReceive
+      # Simulates: RMON risingAlarm for interface receive traffic
+      # Description: Inbound traffic exceeds threshold
+      - alert: HighNetworkReceive
+        expr: |
+          rate(node_network_receive_bytes_total{device!~"lo|veth.*|docker.*"}[5m]) > 100000000
+        for: 5m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: risingAlarm
+        annotations:
+          summary: "High network receive on {{ $labels.instance }}"
+          description: |
+            Simulated RMON risingAlarm for ifInOctets
+            Target: {{ $labels.instance }}
+            Interface: {{ $labels.device }}
+            Current Rate: {{ $value | humanize }}Bps
+            Threshold: 100 MBps
+            Duration: > 5 minutes
+            OID equivalent: ifInOctets rate > risingThreshold
+            Recommended action: Investigate traffic patterns and potential congestion
+
+      # Alert: HighNetworkTransmit
+      # Simulates: RMON risingAlarm for interface transmit traffic
+      # Description: Outbound traffic exceeds threshold
+      - alert: HighNetworkTransmit
+        expr: |
+          rate(node_network_transmit_bytes_total{device!~"lo|veth.*|docker.*"}[5m]) > 100000000
+        for: 5m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: risingAlarm
+        annotations:
+          summary: "High network transmit on {{ $labels.instance }}"
+          description: |
+            Simulated RMON risingAlarm for ifOutOctets
+            Target: {{ $labels.instance }}
+            Interface: {{ $labels.device }}
+            Current Rate: {{ $value | humanize }}Bps
+            Threshold: 100 MBps
+            Duration: > 5 minutes
+            OID equivalent: ifOutOctets rate > risingThreshold
+            Recommended action: Investigate traffic patterns and QoS configuration
+
+      # ============================================
+      # CONTAINER AND SERVICE HEALTH ALERTS
+      # Simulating service availability monitoring
+      # ============================================
+
+      # Alert: ContainerRestartRate
+      # Simulates: Service instability trap
+      # Description: Container restart frequency indicates instability
+      - alert: ContainerRestartRate
+        expr: |
+          rate(container_last_seen{name!=""}[5m]) > 0.01
+        for: 5m
+        labels:
+          severity: warning
+          domain: fault_management
+          snmp_equivalent: serviceInstability
+        annotations:
+          summary: "Container restart rate high for {{ $labels.name }}"
+          description: |
+            Simulated service instability trap
+            Container: {{ $labels.name }}
+            Restart Rate: {{ $value | humanize }} restarts/sec
+            Threshold: 0.01 restarts/sec
+            Duration: > 5 minutes
+            Recommended action: Check container logs and resource constraints
+
+      # Alert: FilesystemInodeUsageHigh
+      # Simulates: Filesystem inode exhaustion threshold
+      # Description: Inode usage indicates potential file system issues
+      - alert: FilesystemInodeUsageHigh
+        expr: |
+          (node_filesystem_files - node_filesystem_files_free) / node_filesystem_files * 100 > 80
+        for: 10m
+        labels:
+          severity: warning
+          domain: performance_management
+          snmp_equivalent: inodeThreshold
+        annotations:
+          summary: "High inode usage on {{ $labels.instance }}"
+          description: |
+            Simulated filesystem inode threshold trap
+            Target: {{ $labels.instance }}
+            Mountpoint: {{ $labels.mountpoint }}
+            Inode Usage: {{ $value | humanize }}%
+            Threshold: > 80%
+            Recommended action: Investigate excessive file creation or clean up small files
+
+      # Alert: PacketErrorRate
+      # Simulates: RMON interface error threshold (RFC 2819)
+      # Description: Network interface error rate exceeds acceptable threshold
+      - alert: PacketErrorRate
+        expr: |
+          rate(node_network_receive_errs_total[5m]) + rate(node_network_transmit_errs_total[5m]) > 10
+        for: 5m
+        labels:
+          severity: warning
+          domain: fault_management
+          snmp_equivalent: interfaceErrorThreshold
+        annotations:
+          summary: "High packet error rate on {{ $labels.instance }}"
+          description: |
+            Simulated RMON interface error threshold event
+            Target: {{ $labels.instance }}
+            Interface: {{ $labels.device }}
+            Error Rate: {{ $value | humanize }} errors/sec
+            Threshold: > 10 errors/sec
+            OID equivalent: ifInErrors + ifOutErrors > threshold
+            Recommended action: Check physical layer, cabling, and interface statistics
+
+      # Alert: PrometheusTargetDown
+      # Simulates: SNMP agent unreachable trap
+      # Description: Prometheus cannot scrape target - agent communication failure
+      - alert: PrometheusTargetDown
+        expr: up{job!="prometheus"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          domain: fault_management
+          snmp_equivalent: agentUnreachable
+        annotations:
+          summary: "Prometheus target {{ $labels.instance }} is down"
+          description: |
+            Simulated SNMP agent unreachable event
+            Target: {{ $labels.instance }}
+            Job: {{ $labels.job }}
+            Status: scrape failed for > 2 minutes
+            Equivalent to: SNMP agent not responding on UDP 161
+            Recommended action: Verify exporter service status and network connectivity
+
+      # Alert: LogErrorBurst
+      # Simulates: Syslog error burst detection
+      # Description: Elevated error rate in logs indicates systemic issues
+      - alert: LogErrorBurst
+        expr: |
+          sum by (instance) (rate({job="varlogs"} |= "error" [5m])) > 10
+        for: 5m
+        labels:
+          severity: warning
+          domain: fault_management
+          snmp_equivalent: logErrorBurst
+        annotations:
+          summary: "High error rate in logs on {{ $labels.instance }}"
+          description: |
+            Simulated syslog error burst detection
+            Target: {{ $labels.instance }}
+            Error Rate: {{ $value | humanize }} errors/sec
+            Threshold: > 10 errors/sec
+            Equivalent to: syslog severity <= error (3)
+            Recommended action: Investigate application and system logs for root cause
+
+      # ============================================
+      # SERVICE-SPECIFIC HEALTH ALERTS
+      # ============================================
+
+      # Alert: PrometheusConfigReloadFailed
+      # Simulates: Configuration management failure trap
+      # Description: Prometheus unable to reload configuration
+      - alert: PrometheusConfigReloadFailed
+        expr: prometheus_config_last_reload_successful == 0
+        for: 5m
+        labels:
+          severity: critical
+          domain: configuration_management
+          snmp_equivalent: configurationError
+        annotations:
+          summary: "Prometheus configuration reload failed"
+          description: |
+            Simulated configuration management failure trap
+            Instance: {{ $labels.instance }}
+            Status: configuration reload unsuccessful
+            Duration: > 5 minutes
+            Recommended action: Check Prometheus logs and validate configuration syntax
+
+      # Alert: GrafanaServiceDown
+      # Simulates: Management console unavailable
+      # Description: Grafana visualization service unreachable
+      - alert: GrafanaServiceDown
+        expr: up{job="grafana"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          domain: fault_management
+          snmp_equivalent: managementConsoleDown
+        annotations:
+          summary: "Grafana service is down"
+          description: |
+            Simulated management console unavailable event
+            Service: Grafana Dashboard
+            Status: unreachable for > 2 minutes
+            Impact: Visualization and management interface unavailable
+            Recommended action: Check Grafana container/service status and logs
